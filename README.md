@@ -8,6 +8,35 @@
 
 > 本项目与 Clash Verge / Clash Party / FlClash / mihomo 官方均无隶属关系；不含任何代理节点、机场订阅或推广链接。**公开版发布包里 core/config.yaml 为空模板（仅 DIRECT/本地直连），不含真实节点与 Token**，使用前请在软件「订阅」页添加你自己的 Clash/Mihomo 订阅链接或本地配置文件。
 
+## 界面预览
+
+> 以下为 v1.4.4 真实 WPF 界面截图（浅色 / 深色、智能选择、节点、配置档、规则、设置更新中心与关闭弹框）。截图在公开仓库中仅作界面展示。
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/overview-light.png" alt="概览（浅色）"><br><sub>概览 · 浅色（出口策略=总模式，显示策略/路由/节点/延迟/权重）</sub></td>
+<td width="50%"><img src="docs/screenshots/overview-dark.png" alt="概览（深色）"><br><sub>概览 · 深色</sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/smart-light.png" alt="智能选择"><br><sub>智能选择：Smart 权重编辑 + 候选节点 + 组测速</sub></td>
+<td><img src="docs/screenshots/nodes-light.png" alt="节点与策略组"><br><sub>节点与策略组：测速并排序 / 排序下拉 / ☆ 收藏 / 手动选用</sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/profiles-light.png" alt="配置档"><br><sub>配置档 Profile：多套完整配置快照切换</sub></td>
+<td><img src="docs/screenshots/rules-light.png" alt="分流规则"><br><sub>分流规则：106 条规则搜索 / 模式切换</sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/settings-update-light.png" alt="设置与更新"><br><sub>设置：更新中心（内核/软件更新）与备份恢复</sub></td>
+<td><img src="docs/screenshots/close-dialog-light.png" alt="关闭弹框（浅色）"><br><sub>关闭弹框 · 浅色（Fluent 卡片选择）</sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/close-dialog-dark.png" alt="关闭弹框（深色）"><br><sub>关闭弹框 · 深色（Mica 居中）</sub></td>
+<td></td>
+</tr>
+</table>
+
+**界面与交互要点**：WPF-UI 4.3 FluentWindow + Fluent 标题栏；浅色 / 深色 / 跟随系统；卡片式布局；长列表虚拟化；原生托盘（蓝色 B 图标、悬停显示实时 ↓/↑ 速率、右键测速与快速切换策略组）；关闭窗口弹出「最小化到托盘 / 退出程序 / 取消」选择框（可记住选择）。
+
 ## 下载（Release）
 
 前往 [Releases](https://github.com/baipiao5555/BoxProxy-Smart/releases/latest) 下载 `v1.4.4` 的两个附件：
@@ -51,6 +80,7 @@ src/BoxProxyPC/        WPF 客户端源码（.NET 10，C# + XAML）
 src/Launcher.cs        启动器源码（.NET Framework 4.x WinExe，调用 dotnet exec BoxProxyPC.dll）
 installer/             公开版 NSIS 安装脚本 installer_public.nsi 与 stop_running.ps1
 config-template/       公开版空模板 config.yaml（无节点/订阅/Token）
+docs/screenshots/      界面预览截图（README 中展示）
 LICENSE                MIT（本项目源码）
 THIRD_PARTY_NOTICES.md 第三方组件与许可
 ```
