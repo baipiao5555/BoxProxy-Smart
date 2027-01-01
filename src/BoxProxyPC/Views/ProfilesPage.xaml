@@ -1,0 +1,29 @@
+<UserControl x:Class="BoxProxyPC.Views.ProfilesPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Border Style="{StaticResource CardStyle}" Padding="16,13,16,12">
+    <Grid>
+      <Grid.RowDefinitions>
+        <RowDefinition Height="Auto"/>
+        <RowDefinition Height="Auto"/>
+        <RowDefinition Height="*"/>
+      </Grid.RowDefinitions>
+      <Grid Grid.Row="0">
+        <StackPanel>
+          <TextBlock Text="配置档（Profile）" Style="{StaticResource SectionTitle}"/>
+          <TextBlock Text="把当前 config.yaml + 机场订阅缓存 + 自定义规则 + 设置保存为命名快照；一键切换整套配置（切换会重启内核，恢复前自动生成安全快照，失败自动回滚）" Style="{StaticResource SubText}"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+          <Button Style="{StaticResource PrimaryButton}" Content="＋ 新建配置档（保存当前）" Click="OnCreateClick" Margin="0,0,8,0"/>
+          <Button Style="{StaticResource GhostButton}" Content="刷新" Click="OnRefreshClick"/>
+        </StackPanel>
+      </Grid>
+      <Border Grid.Row="1" Background="{DynamicResource AccentSoftBrush}" CornerRadius="8" Padding="10,7" Margin="0,11,0,8">
+        <TextBlock x:Name="TxtProfileStatus" Text="正在读取配置档…" FontSize="11.5" Foreground="{DynamicResource AccentTextBrush}" TextWrapping="Wrap"/>
+      </Border>
+      <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel x:Name="ProfilePanel"/>
+      </ScrollViewer>
+    </Grid>
+  </Border>
+</UserControl>
